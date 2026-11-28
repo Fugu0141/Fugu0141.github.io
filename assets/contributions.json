@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T01:25:34.125Z",
+  "generatedAt": "2026-11-28T23:37:57.935Z",
   "from": "2025-11-29",
   "to": "2026-11-28",
-  "totalContributions": 4148,
+  "totalContributions": 5199,
   "days": [
     {
       "date": "2025-11-29",
@@ -1592,12 +1592,12 @@
     {
       "date": "2026-10-12",
       "count": 235,
-      "level": "FOURTH_QUARTILE"
+      "level": "THIRD_QUARTILE"
     },
     {
       "date": "2026-10-13",
       "count": 79,
-      "level": "SECOND_QUARTILE"
+      "level": "FIRST_QUARTILE"
     },
     {
       "date": "2026-10-14",
@@ -1826,8 +1826,8 @@
     },
     {
       "date": "2026-11-28",
-      "count": 77,
-      "level": "FIRST_QUARTILE"
+      "count": 1128,
+      "level": "FOURTH_QUARTILE"
     }
   ]
 }
