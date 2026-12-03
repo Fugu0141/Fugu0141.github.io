@@ -1,14 +1,9 @@
 {
-  "generatedAt": "2026-12-02T15:04:31.496Z",
-  "from": "2025-12-03",
-  "to": "2026-12-02",
-  "totalContributions": 5363,
+  "generatedAt": "2026-12-03T19:28:57.377Z",
+  "from": "2025-12-04",
+  "to": "2026-12-03",
+  "totalContributions": 2463,
   "days": [
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-04",
       "count": 0,
@@ -1042,7 +1037,7 @@
     {
       "date": "2026-06-28",
       "count": 59,
-      "level": "FIRST_QUARTILE"
+      "level": "THIRD_QUARTILE"
     },
     {
       "date": "2026-06-29",
@@ -1052,7 +1047,7 @@
     {
       "date": "2026-06-30",
       "count": 61,
-      "level": "FIRST_QUARTILE"
+      "level": "THIRD_QUARTILE"
     },
     {
       "date": "2026-07-01",
@@ -1127,12 +1122,12 @@
     {
       "date": "2026-07-15",
       "count": 51,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-07-16",
       "count": 52,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-07-17",
@@ -1142,12 +1137,12 @@
     {
       "date": "2026-07-18",
       "count": 37,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-07-19",
       "count": 37,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-07-20",
@@ -1282,7 +1277,7 @@
     {
       "date": "2026-08-15",
       "count": 114,
-      "level": "SECOND_QUARTILE"
+      "level": "FOURTH_QUARTILE"
     },
     {
       "date": "2026-08-16",
@@ -1317,12 +1312,12 @@
     {
       "date": "2026-08-22",
       "count": 35,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-08-23",
       "count": 61,
-      "level": "FIRST_QUARTILE"
+      "level": "THIRD_QUARTILE"
     },
     {
       "date": "2026-08-24",
@@ -1352,7 +1347,7 @@
     {
       "date": "2026-08-29",
       "count": 41,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-08-30",
@@ -1547,12 +1542,12 @@
     {
       "date": "2026-10-07",
       "count": 30,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-10-08",
       "count": 49,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-10-09",
@@ -1572,17 +1567,17 @@
     {
       "date": "2026-10-12",
       "count": 235,
-      "level": "THIRD_QUARTILE"
+      "level": "FOURTH_QUARTILE"
     },
     {
       "date": "2026-10-13",
       "count": 79,
-      "level": "FIRST_QUARTILE"
+      "level": "THIRD_QUARTILE"
     },
     {
       "date": "2026-10-14",
       "count": 74,
-      "level": "FIRST_QUARTILE"
+      "level": "THIRD_QUARTILE"
     },
     {
       "date": "2026-10-15",
@@ -1612,12 +1607,12 @@
     {
       "date": "2026-10-20",
       "count": 47,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-10-21",
       "count": 42,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-10-22",
@@ -1742,7 +1737,7 @@
     {
       "date": "2026-11-15",
       "count": 41,
-      "level": "FIRST_QUARTILE"
+      "level": "SECOND_QUARTILE"
     },
     {
       "date": "2026-11-16",
@@ -1791,33 +1786,33 @@
     },
     {
       "date": "2026-11-25",
-      "count": 3,
-      "level": "FIRST_QUARTILE"
+      "count": 0,
+      "level": "NONE"
     },
     {
       "date": "2026-11-26",
-      "count": 1323,
-      "level": "FOURTH_QUARTILE"
+      "count": 0,
+      "level": "NONE"
     },
     {
       "date": "2026-11-27",
-      "count": 313,
-      "level": "FOURTH_QUARTILE"
+      "count": 2,
+      "level": "FIRST_QUARTILE"
     },
     {
       "date": "2026-11-28",
-      "count": 1142,
-      "level": "FOURTH_QUARTILE"
+      "count": 0,
+      "level": "NONE"
     },
     {
       "date": "2026-11-29",
-      "count": 148,
-      "level": "SECOND_QUARTILE"
+      "count": 7,
+      "level": "FIRST_QUARTILE"
     },
     {
       "date": "2026-11-30",
-      "count": 1,
-      "level": "FIRST_QUARTILE"
+      "count": 0,
+      "level": "NONE"
     },
     {
       "date": "2026-12-01",
@@ -1826,7 +1821,12 @@
     },
     {
       "date": "2026-12-02",
-      "count": 1,
+      "count": 6,
+      "level": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-03",
+      "count": 16,
       "level": "FIRST_QUARTILE"
     }
   ]
