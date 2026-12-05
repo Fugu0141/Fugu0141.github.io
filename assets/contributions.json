@@ -1,19 +1,9 @@
 {
-  "generatedAt": "2026-12-03T19:28:57.377Z",
-  "from": "2025-12-04",
-  "to": "2026-12-03",
+  "generatedAt": "2026-12-05T00:53:49.182Z",
+  "from": "2025-12-06",
+  "to": "2026-12-05",
   "totalContributions": 2463,
   "days": [
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-06",
       "count": 0,
@@ -1828,6 +1818,16 @@
       "date": "2026-12-03",
       "count": 16,
       "level": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0,
+      "level": "NONE"
     }
   ]
 }
