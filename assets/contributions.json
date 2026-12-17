@@ -1,14 +1,9 @@
 {
-  "generatedAt": "2026-12-16T23:59:01.747Z",
-  "from": "2025-12-17",
-  "to": "2026-12-16",
+  "generatedAt": "2026-12-17T21:59:31.248Z",
+  "from": "2025-12-18",
+  "to": "2026-12-17",
   "totalContributions": 2495,
   "days": [
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-18",
       "count": 0,
@@ -1828,6 +1823,11 @@
       "date": "2026-12-16",
       "count": 6,
       "level": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0,
+      "level": "NONE"
     }
   ]
 }
